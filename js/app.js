@@ -2,7 +2,8 @@ const tabs = [
   {
     id: "lowest-price",
     label: "Lowest Price",
-    eyebrow: "YOUR BEST FIT - LOWEST PRICE",
+    name: "Noom",
+    logo: "assets/logo-noom.png",
     headline: "Noom - lowest starting price at $79/mo",
     site: "On Noom’s Website",
     href: "#noom",
@@ -10,7 +11,8 @@ const tabs = [
   {
     id: "insurance",
     label: "Use my insurance",
-    eyebrow: "YOUR BEST FIT - USE MY INSURANCE",
+    name: "Noom",
+    logo: "assets/logo-noom.png",
     headline: "Noom - accepts insurance, HSA/FSA eligible",
     site: "On Noom’s Website",
     href: "#noom",
@@ -18,7 +20,8 @@ const tabs = [
   {
     id: "coaching",
     label: "Coaching & support",
-    eyebrow: "YOUR BEST FIT - COACHING & SUPPORT",
+    name: "Noom",
+    logo: "assets/logo-noom.png",
     headline: "Noom - coaching included with GLP-1 program",
     site: "On Noom’s Website",
     href: "#noom",
@@ -26,7 +29,8 @@ const tabs = [
   {
     id: "brand",
     label: "Brand-name meds",
-    eyebrow: "YOUR BEST FIT - BRAND-NAME MEDS",
+    name: "Hers",
+    logo: "assets/logo-hers.png",
     headline: "Hers - Ozempic®, Wegovy®, Mounjaro® & Zepbound®",
     site: "On Hers’ Website",
     href: "#hers",
@@ -34,7 +38,8 @@ const tabs = [
   {
     id: "start-fast",
     label: "Start fast",
-    eyebrow: "YOUR BEST FIT - START FAST",
+    name: "Sprout",
+    logo: "assets/logo-sprout.png",
     headline: "Sprout - doctor-prescribed within 48 hours",
     site: "On Sprout’s Website",
     href: "#sprout",
@@ -42,7 +47,8 @@ const tabs = [
   {
     id: "guarantee",
     label: "Money-back guarantee",
-    eyebrow: "YOUR BEST FIT - MONEY-BACK GUARANTEE",
+    name: "Remedy Meds",
+    logo: "assets/logo-remedy.png",
     headline: "Remedy Meds - lose 15% or get a full refund",
     site: "On Remedy Meds’ Website",
     href: "#remedy-meds",
@@ -154,7 +160,7 @@ const products = [
 ];
 
 const tablist = document.querySelector(".priority-tabs");
-const eyebrow = document.getElementById("priority-eyebrow");
+const logo = document.getElementById("priority-logo");
 const headline = document.getElementById("priority-headline");
 const site = document.getElementById("priority-site");
 const link = document.getElementById("priority-link");
@@ -162,7 +168,8 @@ const panel = document.getElementById("priority-panel");
 const productsRoot = document.getElementById("products");
 
 function renderResult(tab) {
-  eyebrow.textContent = tab.eyebrow;
+  logo.src = tab.logo;
+  logo.alt = tab.name;
   headline.textContent = tab.headline;
   site.textContent = tab.site;
   link.href = tab.href;
